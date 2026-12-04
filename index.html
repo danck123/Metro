@@ -1,84 +1,1284 @@
-<!doctype html>
-<html lang="en">
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Avionics Supply Co. — browse avionics and aircraft equipment listings and request a quote.">
-<meta name="theme-color" content="#101d2b"><title>Avionics Supply Co. | Aviation Equipment</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--n:#101d2b;--n2:#1a3044;--b:#4a9bd6;--o:#e58b43;--p:#f3f6f8;--ink:#1c2a36;--mut:#667583;--line:#dce3e8;--sans:"DM Sans",sans-serif;--disp:"Barlow Condensed",sans-serif;--mono:"DM Mono",monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--p);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}.stripe{height:5px;background:linear-gradient(90deg,var(--b) 0 68%,var(--o) 68% 72%,var(--n) 72%)}
-header{height:76px;background:var(--n);color:#fff;position:sticky;top:0;z-index:10}.head{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid #8dc5eb;border-radius:50%;display:grid;place-items:center;color:#9bd0f0;font:600 15px var(--disp);outline:1px dashed #8dc5eb;outline-offset:-5px}.logo b{font:600 20px var(--disp);letter-spacing:.08em}.logo small{display:block;color:#9aaaba;font:9px var(--mono);letter-spacing:.12em}.nav{display:flex;gap:28px;align-items:center;font-size:12px;color:#c6d2dc}.nav a:hover{color:#8dc5eb}.nav .cta{background:var(--o);color:var(--n);padding:12px 16px;font-weight:700}.menu{display:none;background:none;border:0;color:white;font-size:24px}
-.hero{min-height:550px;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--n);color:white}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101d2bf5 0%,#101d2bdc 48%,#101d2b4a),url("https://images.unsplash.com/photo-1559060017-445fb9722f2a?auto=format&fit=crop&w=1700&q=85") center/cover}.hero:after{content:"";position:absolute;inset:0;opacity:.12;background-image:linear-gradient(#9dc7e6 1px,transparent 1px),linear-gradient(90deg,#9dc7e6 1px,transparent 1px);background-size:50px 50px}.hero-inner{position:relative;z-index:1;padding:85px 0}.eyebrow,.kicker{font:10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#79b8e2}.hero h1{font:600 clamp(56px,7vw,88px)/.93 var(--disp);text-transform:uppercase;margin:20px 0;max-width:700px}.hero h1 em{font-style:normal;color:#8ec8ee}.hero p{max-width:550px;color:#c6d2dc;font-size:14px;line-height:1.9}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 20px;border:1px solid transparent;font-size:11px;font-weight:700;letter-spacing:.04em}.primary{background:var(--o);color:var(--n)}.outline{border-color:#a9bdcc;color:white}.dark{background:var(--n);color:white}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.proof{background:white;border-bottom:1px solid var(--line)}.proofgrid{display:grid;grid-template-columns:repeat(3,1fr)}.proofitem{padding:20px;border-right:1px solid var(--line);font-size:11px;color:var(--mut)}.proofitem:first-child{border-left:1px solid var(--line)}.proofitem b{display:block;color:var(--ink);font-size:12px;margin-bottom:4px}
-section.section{padding:82px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:27px}.section h2{font:600 clamp(40px,5vw,58px)/.98 var(--disp);text-transform:uppercase;color:var(--n);margin:9px 0}.intro{font-size:12px;line-height:1.8;color:var(--mut);max-width:430px}.searchbox{background:white;border:1px solid var(--line);padding:18px;box-shadow:0 12px 35px #10203310}.searchlabel{display:block;font:10px var(--mono);letter-spacing:.13em;color:var(--mut);margin-bottom:9px}.searchrow{display:grid;grid-template-columns:1.7fr 1fr 1fr auto;gap:9px}.field,.searchrow select{height:45px;width:100%;border:1px solid var(--line);padding:0 12px;background:#fbfcfd;font-size:12px;color:var(--ink);outline:none}.field:focus,.searchrow select:focus,textarea:focus{border-color:var(--b);box-shadow:0 0 0 3px #4a9bd61b}.searchrow .btn{height:45px}.filterline{display:flex;justify-content:space-between;align-items:center;margin:17px 0;font-size:11px;color:var(--mut)}.filterline select{border:0;background:transparent;padding:7px}.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.product{background:white;border:1px solid var(--line);display:grid;grid-template-columns:205px 1fr;min-height:235px;transition:.2s}.product:hover{box-shadow:0 15px 40px #10203318;transform:translateY(-2px)}.photo{position:relative;min-height:235px;background:#e4ebf0}.photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.tag{position:absolute;top:11px;left:11px;background:#102033e8;color:#e6f3fb;padding:6px 8px;font:9px var(--mono);text-transform:uppercase}.details{padding:18px;display:flex;flex-direction:column;align-items:flex-start}.catname{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#478dbd}.details h3{font:600 25px/1.05 var(--disp);text-transform:uppercase;color:var(--n);margin:8px 0}.part{font:10px var(--mono);color:var(--mut);margin-bottom:10px}.pills{display:flex;gap:6px;flex-wrap:wrap}.pill{font-size:9px;padding:5px 7px;background:#edf3f7;color:#43596a}.price{font:600 20px var(--disp);color:var(--n);margin-top:auto;padding-top:12px}.price small{font:10px var(--sans);color:var(--mut);font-weight:400}.actions2{display:flex;gap:14px;align-items:center;margin-top:12px}.actions2 .btn{padding:10px 13px}.linkbtn{border:0;background:none;color:#317fae;font-size:11px;font-weight:700;padding:0}.notice{margin-top:22px;padding:14px 16px;background:#fff5e9;border-left:3px solid var(--o);font-size:11px;line-height:1.7;color:#72583e}.empty{padding:42px;text-align:center;background:white;border:1px dashed var(--line);color:var(--mut);font-size:13px}
-.categories{background:#e9f0f4}.catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:28px}.cat{background:white;border:1px solid #d9e3e9;padding:20px;text-align:left;min-height:108px;transition:.2s}.cat:hover{border-color:var(--b);transform:translateY(-2px)}.cat small{font:9px var(--mono);color:#518eb7}.cat b{display:block;font:600 21px var(--disp);text-transform:uppercase;color:var(--n);margin-top:12px}
-.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.aboutpic{height:370px;overflow:hidden;background:var(--n)}.aboutpic img{width:100%;height:100%;object-fit:cover}.aboutcopy p{font-size:13px;line-height:2;color:var(--mut)}.facts{display:flex;gap:25px;border-top:1px solid var(--line);padding-top:16px;margin-top:22px}.facts b{display:block;font:600 22px var(--disp);color:var(--n)}.facts small{font-size:10px;color:var(--mut)}
-.quote{background:var(--n);color:white}.quote h2{color:white}.quotegrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.quote-copy p{font-size:13px;line-height:1.9;color:#bdcbd6}.form{background:white;color:var(--ink);padding:25px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.formfield.full{grid-column:1/-1}.formfield label{display:block;font-size:10px;font-weight:700;margin-bottom:7px;color:#465767}.formfield input,.formfield textarea{width:100%;border:1px solid var(--line);padding:12px;font-size:12px;outline:none}.formfield textarea{min-height:95px;resize:vertical}.req{color:#bb6333}.note{font-size:10px;line-height:1.6;color:var(--mut);margin:12px 0}.success,.error{display:none;padding:12px;margin-top:12px;font-size:11px;line-height:1.6}.success{background:#e7f5ed;border-left:3px solid #2b805c;color:#245c45}.error{background:#fff0ed;border-left:3px solid #b94b39;color:#86372d}.success.show,.error.show{display:block}
-footer{background:#091521;color:#afbfcc;padding:25px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px}.foot small{font-size:10px}.footnav{display:flex;gap:18px;font-size:10px}
-dialog{border:0;padding:0;width:min(830px,calc(100% - 25px));max-height:90vh;box-shadow:0 20px 80px #0008}dialog::backdrop{background:#06111dc9;backdrop-filter:blur(4px)}.modal{display:grid;grid-template-columns:1fr 1fr;position:relative}.modalphoto{min-height:370px;background:#e4ebf0}.modalphoto img{width:100%;height:100%;object-fit:cover}.modalcopy{padding:35px;display:flex;flex-direction:column}.modalcopy h2{font:600 36px/1 var(--disp);text-transform:uppercase;color:var(--n);margin:12px 0}.modalcopy p{font-size:12px;line-height:1.8;color:var(--mut)}.modalcopy .btn{margin-top:auto}.meta{font-size:10px;line-height:2;color:var(--mut);margin:12px 0 22px}.close{position:absolute;right:12px;top:12px;width:34px;height:34px;border:0;border-radius:50%;background:white;font-size:22px;z-index:2}
-@media(max-width:900px){.products{grid-template-columns:1fr}.catgrid{grid-template-columns:repeat(2,1fr)}.searchrow{grid-template-columns:1fr 1fr}.searchrow .mainsearch,.searchrow .btn{grid-column:1/-1}.quotegrid{gap:25px}}
-@media(max-width:650px){.wrap{width:calc(100% - 32px)}header{height:68px}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--n);padding:10px 20px 20px;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:13px 0}.nav .cta{text-align:center;margin-top:8px}.menu{display:block}.hero{min-height:550px}.hero-inner{padding:70px 0}.hero h1{font-size:58px}.proofgrid{grid-template-columns:1fr}.proofitem,.proofitem:first-child{border:0;border-bottom:1px solid var(--line);padding:13px 4px}.section.section{padding:62px 0}.section-head{display:block}.intro{margin-top:12px}.searchrow{grid-template-columns:1fr}.searchrow .mainsearch,.searchrow .btn{grid-column:auto}.filterline{align-items:flex-start;flex-direction:column}.product{grid-template-columns:1fr}.photo{min-height:220px}.details{min-height:220px}.catgrid{grid-template-columns:1fr 1fr;gap:8px}.cat{padding:14px;min-height:95px}.cat b{font-size:18px}.aboutgrid,.quotegrid{grid-template-columns:1fr;gap:25px}.aboutpic{height:260px}.form{padding:18px}.formgrid{grid-template-columns:1fr}.formfield.full{grid-column:auto}.modal{grid-template-columns:1fr}.modalphoto{height:220px;min-height:220px}.modalcopy{padding:24px}.foot{align-items:flex-start;flex-direction:column}.footnav{flex-wrap:wrap}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHARON LAFONT | Private Aviation & Dubai Luxury Real Estate</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Crisp Geometric Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Refined Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#080A0F',
+            midnight: '#0D121C',
+            surface: '#121826',
+            alabaster: '#F8FAFC',
+            champagne: '#D4AF37',
+            champagneLight: '#E8CC6B',
+            muted: '#94A3B8'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Ultra-Luxury Scrollbar & Utilities */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080A0F;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2A3447;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    body {
+      background-color: #080A0F;
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8220 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-border-glow {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gold-border-glow:hover {
+      border-color: rgba(212, 175, 55, 0.75);
+      box-shadow: 0 12px 40px -12px rgba(212, 175, 55, 0.18);
+    }
+
+    .glass-panel {
+      background: rgba(13, 18, 28, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(248, 250, 252, 0.08);
+    }
+
+    .hero-bg-fallback {
+      background: radial-gradient(circle at 75% 25%, rgba(212, 175, 55, 0.14), transparent 45%),
+                  linear-gradient(135deg, #080A0F 0%, #0D121C 55%, #131B2E 100%);
+    }
+
+    /* Subtle Fade-In Animation */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.7s ease-out forwards;
+    }
+  </style>
 </head>
-<body>
-<div class="stripe"></div>
-<header><div class="wrap head">
-<a class="logo" href="#home"><span class="mark">ASC</span><span><b>AVIONICS SUPPLY CO.</b><small>AVIATION EQUIPMENT & COMPONENTS</small></span></a>
-<button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav class="nav" id="nav"><a href="#inventory">Inventory</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a><a class="cta" href="#contact">REQUEST A QUOTE ↗</a></nav>
-</div></header>
-<main id="home">
-<section class="hero"><div class="wrap hero-inner"><div class="eyebrow">AVIONICS / AIRCRAFT EQUIPMENT / COMPONENTS</div><h1>Equipment for<br><em>the flight ahead.</em></h1><p>Explore avionics and aircraft equipment listings from Avionics Supply Co. Search by manufacturer or part number, review listing details and contact the seller to confirm condition, price and availability.</p><div class="actions"><a class="btn primary" href="#inventory">SEARCH INVENTORY ↓</a><a class="btn outline" href="#contact">SUBMIT AN ENQUIRY ↗</a></div></div></section>
-<div class="proof"><div class="wrap proofgrid"><div class="proofitem"><b>⌕ &nbsp; Part-number search</b>Find a component by its reference</div><div class="proofitem"><b>◈ &nbsp; Listing details</b>Review advertised condition and notes</div><div class="proofitem"><b>↗ &nbsp; Quote-led enquiries</b>Ask about price and availability</div></div></div>
-<section class="section" id="inventory"><div class="wrap">
-<div class="section-head"><div><div class="kicker">CURRENT LISTINGS</div><h2>Search inventory</h2></div><p class="intro">Search by product name, manufacturer or exact part number. Reconfirm listing details and availability with the seller before purchase.</p></div>
-<div class="searchbox"><label class="searchlabel" for="search">SEARCH BY PART NUMBER, PRODUCT OR KEYWORD</label><div class="searchrow"><input class="field mainsearch" id="search" placeholder="e.g. 011-01264-50, Garmin, headset"><select id="condition"><option value="">All conditions</option><option>Serviceable</option><option>Lightly used</option></select><select id="manufacturer"><option value="">All manufacturers</option><option>Garmin</option><option>Lightspeed</option></select><button class="btn dark" id="searchBtn">SEARCH</button></div></div>
-<div class="filterline"><span id="count">2 seller-advertised listings</span><label>SORT BY <select id="sort"><option value="featured">Featured</option><option value="price">Price: low to high</option><option value="name">Name: A–Z</option></select></label></div>
-<div class="products" id="products"></div><div class="empty" id="empty" hidden>No listings match those filters. Try another search or clear your filters.</div>
-<div class="notice"><b>Listing information notice:</b> These initial listings are transcribed from visible seller posts. Prices, quantity, condition and availability may change. Confirm details directly with Avionics Supply Co. No aircraft compatibility or installation suitability is implied. Product images are illustrative, not photographs of the exact items.</div>
-</div></section>
-<section class="section categories" id="categories"><div class="wrap"><div class="kicker">EQUIPMENT DIRECTORY</div><h2>Browse by category</h2><p class="intro">Categories are ready for the seller's future inventory.</p><div class="catgrid">
-<button class="cat" data-category="Flight Displays & Instruments"><small>01 / FLIGHT SYSTEMS</small><b>Flight displays & instruments ↗</b></button>
-<button class="cat" data-category="Navigation & GPS"><small>02 / NAVIGATION</small><b>Navigation & GPS ↗</b></button>
-<button class="cat" data-category="Communication"><small>03 / COMMUNICATION</small><b>Communication ↗</b></button>
-<button class="cat" data-category="Headsets & Audio"><small>04 / AUDIO</small><b>Headsets & audio ↗</b></button>
-<button class="cat" data-category="Autopilot"><small>05 / FLIGHT CONTROL</small><b>Autopilot systems ↗</b></button>
-<button class="cat" data-category="Transponders"><small>06 / SURVEILLANCE</small><b>Transponders ↗</b></button>
-<button class="cat" data-category="Electrical Components"><small>07 / ELECTRICAL</small><b>Electrical components ↗</b></button>
-<button class="cat" data-category="Other Equipment"><small>08 / OTHER</small><b>Other equipment ↗</b></button>
-</div></div></section>
-<section class="section" id="about"><div class="wrap aboutgrid"><div class="aboutpic"><img src="https://images.unsplash.com/photo-1559060017-445fb9722f2a?auto=format&fit=crop&w=1100&q=85" alt="Illustrative aircraft cockpit" loading="lazy"></div><div class="aboutcopy"><div class="kicker">ABOUT THE SELLER</div><h2>Focused on aviation equipment.</h2><p>Avionics Supply Co. is presented here as an aviation equipment seller with listings for avionics and related aircraft components. This website provides a clearer way to browse advertised items and send product-specific enquiries.</p><p>Buyers should ask the seller to confirm the part number, condition, included accessories, price, availability and application requirements before proceeding.</p><div class="facts"><div><b>USA</b><small>Location shown on Facebook page</small></div><div><b>Direct</b><small>Product-specific enquiries</small></div></div></div></div></section>
-<section class="section quote" id="contact"><div class="wrap quotegrid"><div class="quote-copy"><div class="kicker">CONTACT / SALES ENQUIRY</div><h2>Let's discuss the part you need.</h2><p>Send an enquiry about a listed component or describe the equipment you are looking for. Include a part number and intended application where known.</p><p><b>Business contact details have not yet been supplied.</b> Phone, email, address and direct messaging details are intentionally not invented.</p></div>
-<form class="form" id="form" novalidate><div class="formgrid">
-<div class="formfield"><label for="name">FULL NAME <span class="req">*</span></label><input id="name" required placeholder="Your name"></div>
-<div class="formfield"><label for="email">EMAIL ADDRESS <span class="req">*</span></label><input id="email" type="email" required placeholder="you@example.com"></div>
-<div class="formfield"><label for="phone">PHONE (OPTIONAL)</label><input id="phone" placeholder="Country code + number"></div>
-<div class="formfield"><label for="org">COMPANY / ORGANISATION</label><input id="org" placeholder="Organisation name"></div>
-<div class="formfield full"><label for="product">PRODUCT / PART NUMBER</label><input id="product" placeholder="e.g. Garmin GDU 620 / 011-01264-50"></div>
-<div class="formfield"><label for="qty">QUANTITY</label><input id="qty" type="number" min="1" value="1"></div>
-<div class="formfield"><label for="application">AIRCRAFT / APPLICATION</label><input id="application" placeholder="Optional"></div>
-<div class="formfield full"><label for="message">YOUR ENQUIRY <span class="req">*</span></label><textarea id="message" required placeholder="Tell us what you need to confirm…"></textarea></div>
-<div class="formfield full"><button class="btn primary" type="submit">SUBMIT DEMO ENQUIRY ↗</button><p class="note">Demo only: this standalone file does not email or transmit enquiries to the seller. Submission shows a local confirmation. Connect a real email, CRM or backend endpoint before accepting live customer enquiries.</p><div class="success" id="success" role="status"></div><div class="error" id="error" role="alert"></div></div>
-</div></form></div></section>
-</main>
-<footer><div class="wrap foot"><div class="logo"><span class="mark">ASC</span><span><b>AVIONICS SUPPLY CO.</b><small>AVIATION EQUIPMENT & COMPONENTS</small></span></div><div class="footnav"><a href="#inventory">Inventory</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> Avionics Supply Co. · Demo website</small></div></footer>
-<dialog id="dialog"><button class="close" id="close" aria-label="Close">×</button><div class="modal" id="modal"></div></dialog>
-<script>
-const inventory=[
-{id:"gdu620",name:"Garmin G500 GDU 620",maker:"Garmin",part:"011-01264-50",category:"Flight Displays & Instruments",condition:"Serviceable",price:2340,priceText:"$2,340 USD",quantity:"Not stated",availability:"Confirm with seller",image:"https://images.unsplash.com/photo-1483450388369-9ed95738483c?auto=format&fit=crop&w=900&q=85",description:"The seller's Facebook post describes this as an original equipment manufacturer GDU 620 primary flight display (PFD) and multifunction display (MFD) cockpit unit, with a high-resolution dual-screen 6.5-inch LCD hardware assembly. Confirm exact contents, condition, price and availability directly with the seller."},
-{id:"sierra",name:"Lightspeed Sierra Aviation Headset",maker:"Lightspeed",part:"Not provided",category:"Headsets & Audio",condition:"Lightly used",price:null,priceText:"Request price",quantity:"2 sets advertised",availability:"Reconfirm quantity",image:"https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=85",description:"The seller's Facebook post advertises a lightly used Lightspeed Sierra aviation headset and visibly mentions ANR (active noise reduction) and Bluetooth. The post text is truncated after additional feature wording, so other specifications and included accessories must be confirmed."}
-];
-const $=id=>document.getElementById(id),products=$("products");
-function render(){let term=$("search").value.trim().toLowerCase(),cond=$("condition").value,maker=$("manufacturer").value;let rows=inventory.filter(p=>(!term||[p.name,p.maker,p.part,p.category,p.description].join(" ").toLowerCase().includes(term))&&(!cond||p.condition===cond)&&(!maker||p.maker===maker));let sort=$("sort").value;if(sort==="name")rows.sort((a,b)=>a.name.localeCompare(b.name));if(sort==="price")rows.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));$("count").textContent=`${rows.length} of 2 seller-advertised listings`;products.innerHTML=rows.map(p=>`<article class="product"><div class="photo"><img src="${p.image}" alt="${p.name} — illustrative image" loading="lazy"><span class="tag">Seller listing</span></div><div class="details"><div class="catname">${p.category}</div><h3>${p.name}</h3><div class="part">P/N: ${p.part}</div><div class="pills"><span class="pill">${p.maker}</span><span class="pill">${p.condition}</span><span class="pill">${p.availability}</span></div><div class="price">${p.priceText} <small>${p.price!==null?"· Advertised":" "}</small></div><div class="actions2"><button class="btn dark" data-detail="${p.id}">VIEW DETAILS</button><button class="linkbtn" data-quote="${p.id}">REQUEST QUOTE ↗</button></div></div></article>`).join("");$("empty").hidden=rows.length>0;products.hidden=rows.length===0}
-function details(id){let p=inventory.find(x=>x.id===id);$("modal").innerHTML=`<div class="modalphoto"><img src="${p.image}" alt="${p.name} — illustrative image"></div><div class="modalcopy"><div class="kicker">${p.category}</div><h2>${p.name}</h2><p>${p.description}</p><div class="meta"><b>Manufacturer:</b> ${p.maker}<br><b>Part number:</b> ${p.part}<br><b>Condition:</b> ${p.condition}<br><b>Advertised price:</b> ${p.priceText}<br><b>Quantity:</b> ${p.quantity}<br><b>Availability:</b> ${p.availability}<br><br>Image is illustrative, not a photograph of the exact item. Confirm specifications and suitability with the seller.</div><button class="btn primary" id="ask">ASK ABOUT THIS PART ↗</button></div>`;$("ask").onclick=()=>{$("product").value=`${p.name} — P/N ${p.part}`;$("dialog").close();$("contact").scrollIntoView({behavior:"smooth"})};$("dialog").showModal()}
-document.addEventListener("click",e=>{let d=e.target.closest("[data-detail]"),q=e.target.closest("[data-quote]");if(d)details(d.dataset.detail);if(q){let p=inventory.find(x=>x.id===q.dataset.quote);$("product").value=`${p.name} — P/N ${p.part}`;$("contact").scrollIntoView({behavior:"smooth"})}});
-$("close").onclick=()=>$("dialog").close();["search","condition","manufacturer","sort"].forEach(id=>$(id).addEventListener("input",render));$("searchBtn").onclick=render;
-document.querySelectorAll("[data-category]").forEach(b=>b.onclick=()=>{$("search").value="";$("condition").value="";$("manufacturer").value="";$("inventory").scrollIntoView({behavior:"smooth"});let cat=b.dataset.category;if(cat==="Headsets & Audio"){$("search").value="Lightspeed";render()}else{$("search").value=cat;render()}});
-$("form").onsubmit=e=>{e.preventDefault();$("success").classList.remove("show");$("error").classList.remove("show");let name=$("name").value.trim(),email=$("email").value.trim(),message=$("message").value.trim();if(!name||!email||!message){$("error").textContent="Please complete your name, email address and enquiry message.";$("error").classList.add("show");return}if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){$("error").textContent="Please enter a valid email address.";$("error").classList.add("show");return}let ref="ASC-"+Math.random().toString(36).slice(2,8).toUpperCase();$("success").innerHTML=`<b>Demo enquiry prepared — ${ref}</b><br>Thank you, ${safe(name)}. Your form passed validation. It has <b>not</b> been sent to Avionics Supply Co.; connect a real enquiry destination before launch.`;$("success").classList.add("show");$("form").reset()};
-function safe(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-$("menu").onclick=()=>{let open=$("nav").classList.toggle("open");$("menu").setAttribute("aria-expanded",String(open));$("menu").textContent=open?"×":"☰"};$("nav").querySelectorAll("a").forEach(a=>a.onclick=()=>{$("nav").classList.remove("open");$("menu").setAttribute("aria-expanded","false");$("menu").textContent="☰"});
-$("year").textContent=new Date().getFullYear();render();
-</script>
-</body></html>
+<body class="antialiased selection:bg-champagne selection:text-obsidian">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP EXECUTIVE NAVIGATION BAR                                       -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Wordmark -->
+        <a href="#" class="flex flex-col group">
+          <span class="font-serif text-xl sm:text-2xl tracking-[0.22em] font-semibold text-alabaster group-hover:text-champagne transition-colors">
+            SHARON LAFONT
+          </span>
+          <span class="text-[9px] sm:text-[10px] tracking-[0.28em] text-champagne uppercase mt-0.5">
+            Aviation • Dubai Real Estate
+          </span>
+        </a>
+
+        <!-- Desktop Anchor Navigation -->
+        <nav class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.18em] text-alabaster/80">
+          <a href="#aviation" class="hover:text-champagne transition-colors py-2">Aviation</a>
+          <a href="#charter" class="hover:text-champagne transition-colors py-2">Charter</a>
+          <a href="#real-estate" class="hover:text-champagne transition-colors py-2">Dubai Real Estate</a>
+          <a href="#advisory" class="hover:text-champagne transition-colors py-2">Advisory</a>
+          <a href="#private-desk" class="hover:text-champagne transition-colors py-2">Private Desk</a>
+        </nav>
+
+        <!-- Currency Switcher & CTA -->
+        <div class="flex items-center space-x-3 sm:space-x-4">
+          <!-- Live AED / USD / EUR Toggle -->
+          <div class="flex items-center bg-obsidian/90 border border-white/15 rounded-full p-1 text-[11px] font-medium" role="group" aria-label="Currency selector">
+            <button type="button" onclick="setCurrency('USD')" data-curr="USD" class="curr-btn px-2.5 py-1 rounded-full bg-champagne text-obsidian font-semibold transition-all">USD</button>
+            <button type="button" onclick="setCurrency('AED')" data-curr="AED" class="curr-btn px-2.5 py-1 rounded-full text-alabaster/70 hover:text-alabaster transition-all">AED</button>
+            <button type="button" onclick="setCurrency('EUR')" data-curr="EUR" class="curr-btn px-2.5 py-1 rounded-full text-alabaster/70 hover:text-alabaster transition-all">EUR</button>
+          </div>
+
+          <!-- Private Desk CTA -->
+          <a href="#private-desk" class="hidden sm:inline-flex items-center px-5 py-2.5 rounded-full border border-champagne text-champagne text-xs uppercase tracking-[0.18em] font-medium hover:bg-champagne hover:text-obsidian transition-all duration-300">
+            Private Desk
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-lg border border-white/15 text-alabaster hover:border-champagne hover:text-champagne transition-colors">
+            <i class="fa-solid fa-bars text-base"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-midnight border-t border-white/10 px-6 py-6 space-y-4">
+      <div class="flex flex-col space-y-3 text-xs uppercase tracking-[0.2em] text-alabaster/90">
+        <a href="#aviation" onclick="closeMobileMenu()" class="py-2 border-b border-white/5 hover:text-champagne">Private Aviation</a>
+        <a href="#charter" onclick="closeMobileMenu()" class="py-2 border-b border-white/5 hover:text-champagne">Jet Charter Estimator</a>
+        <a href="#real-estate" onclick="closeMobileMenu()" class="py-2 border-b border-white/5 hover:text-champagne">Dubai Real Estate</a>
+        <a href="#advisory" onclick="closeMobileMenu()" class="py-2 border-b border-white/5 hover:text-champagne">Executive Advisory</a>
+        <a href="#private-desk" onclick="closeMobileMenu()" class="pt-2 text-champagne font-semibold">Access Private Desk →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. SPLIT-HERO EXECUTIVE GATEWAY                                       -->
+  <!-- ===================================================================== -->
+  <section class="relative min-h-screen flex flex-col justify-between pt-20 hero-bg-fallback overflow-hidden">
+    <!-- Atmospheric Split Background Imagery -->
+    <div class="absolute inset-0 grid grid-cols-1 lg:grid-cols-2 opacity-35 pointer-events-none">
+      <!-- Left Split: Private Aviation -->
+      <div class="relative h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-white/10">
+        <img 
+          src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=1400&q=80" 
+          alt="Private Executive Jet" 
+          onerror="this.style.display='none'"
+          class="w-full h-full object-cover object-center scale-105 transition-transform duration-1000"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-obsidian/40"></div>
+      </div>
+      <!-- Right Split: Dubai Skyline Luxury -->
+      <div class="relative h-full overflow-hidden hidden lg:block">
+        <img 
+          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1400&q=80" 
+          alt="Dubai Luxury Skyline" 
+          onerror="this.style.display='none'"
+          class="w-full h-full object-cover object-center scale-105"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/65 to-obsidian/40"></div>
+      </div>
+    </div>
+
+    <!-- Main Hero Foreground Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-auto py-16 sm:py-24 text-center">
+      <div class="inline-flex items-center space-x-2.5 px-4 py-1.5 rounded-full border border-champagne/40 bg-midnight/80 backdrop-blur-md mb-8 animate-fade-up">
+        <span class="w-1.5 h-1.5 rounded-full bg-champagne animate-pulse"></span>
+        <span class="text-[11px] uppercase tracking-[0.25em] text-champagne font-medium">
+          Geneva • Dubai • Global Aviation Desk
+        </span>
+      </div>
+
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal tracking-tight leading-[1.1] max-w-5xl mx-auto text-alabaster animate-fade-up">
+        Sovereign Access to <span class="italic gold-gradient-text">Private Aviation</span> &amp; <span class="italic gold-gradient-text">Dubai Trophy Assets</span>
+      </h1>
+
+      <p class="mt-6 max-w-2xl mx-auto text-sm sm:text-base text-alabaster/75 font-light leading-relaxed animate-fade-up">
+        Bespoke commercial &amp; executive aircraft acquisitions, on-demand global charter, and off-market luxury residences curated for principals, family offices, and institutional investors.
+      </p>
+
+      <!-- Dual-Vertical Interactive Selector Pill -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up">
+        <div class="inline-flex flex-col sm:flex-row p-1.5 rounded-2xl sm:rounded-full bg-midnight/90 border border-white/15 shadow-2xl backdrop-blur-xl">
+          <button type="button" onclick="navigateVertical('aviation')" class="px-7 py-3.5 rounded-xl sm:rounded-full bg-champagne text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-champagneLight transition-all flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-plane-up"></i>
+            <span>Explore Private Aviation</span>
+          </button>
+          <button type="button" onclick="navigateVertical('real-estate')" class="px-7 py-3.5 rounded-xl sm:rounded-full text-alabaster hover:text-champagne text-xs uppercase tracking-[0.18em] font-medium transition-all flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Explore Dubai Portfolio</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Featured Flagship Callout Banner -->
+      <div class="mt-12 max-w-xl mx-auto glass-panel rounded-2xl p-4 sm:px-6 border border-champagne/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-champagne font-semibold block">
+            Mandate Alert • Available For Sale
+          </span>
+          <p class="font-serif text-lg sm:text-xl text-alabaster mt-0.5">
+            2025 Airbus A320-251neo — Commercial / VIP Configuration
+          </p>
+        </div>
+        <button type="button" onclick="openSpecModal('AIRBUS A320-251neo (2025)', 'Commercial / Corporate VIP • Delivery Ready')" class="shrink-0 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-champagne hover:text-obsidian border border-champagne/40 text-champagne text-[11px] uppercase tracking-[0.16em] font-medium transition-all">
+          Request Dossier
+        </button>
+      </div>
+    </div>
+
+    <!-- Credibility Strip -->
+    <div class="relative z-10 border-t border-white/10 bg-obsidian/90 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+        <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-alabaster/70 text-center">
+          <span class="flex items-center gap-2"><span class="text-champagne">✦</span> Global Aircraft Sourcing</span>
+          <span class="hidden md:inline text-white/20">|</span>
+          <span class="flex items-center gap-2"><span class="text-champagne">✦</span> Commercial &amp; Corporate Fleet Sales</span>
+          <span class="hidden md:inline text-white/20">|</span>
+          <span class="flex items-center gap-2"><span class="text-champagne">✦</span> Off-Market &amp; Prime Dubai Residences</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. PRIVATE AVIATION HUB (ACQUISITION, SALES & CHARTER)                -->
+  <!-- ===================================================================== -->
+  <section id="aviation" class="py-24 sm:py-32 bg-obsidian relative border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.28em] text-champagne block mb-3">01 / Private &amp; Commercial Aviation</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-alabaster font-normal">
+            Aircraft Acquisition, Sales &amp; Fleet Advisory
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-muted leading-relaxed">
+          Direct off-market access to factory-new commercial airliners and ultra-long-range business jets for airlines, principals, and aviation capital funds.
+        </p>
+      </div>
+
+      <!-- FLAGSHIP MANDATE: 2025 AIRBUS A320-251neo -->
+      <div class="rounded-3xl bg-midnight gold-border-glow overflow-hidden mb-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Visual Side -->
+          <div class="lg:col-span-6 relative min-h-[300px] sm:min-h-[420px] bg-gradient-to-br from-surface to-obsidian overflow-hidden">
+            <img 
+              src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=1400&q=80" 
+              alt="Airbus A320-251neo 2025" 
+              onerror="this.style.display='none'"
+              class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-midnight via-transparent to-obsidian/40"></div>
+            <div class="absolute top-5 left-5 flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-full bg-champagne text-obsidian text-[10px] uppercase tracking-[0.2em] font-bold shadow-lg">
+                Flagship Mandate • 2025
+              </span>
+              <span class="px-3.5 py-1.5 rounded-full bg-obsidian/85 backdrop-blur-md border border-white/15 text-alabaster text-[10px] uppercase tracking-[0.2em]">
+                Available For Sale
+              </span>
+            </div>
+          </div>
+
+          <!-- Dossier Details Side -->
+          <div class="lg:col-span-6 p-7 sm:p-10 lg:p-12 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-champagne mb-3">
+                <span>Commercial Airliner / ACJ Conversion Candidate</span>
+                <span>Year: 2025</span>
+              </div>
+              <h3 class="font-serif text-3xl sm:text-4xl text-alabaster font-medium">
+                AIRBUS A320-251neo
+              </h3>
+              <p class="mt-4 text-sm sm:text-base text-alabaster/80 leading-relaxed">
+                An exceptional acquisition opportunity for commercial airlines, private fleet operators, and institutional aviation investors. Factory-new 2025 delivery slot with next-generation CFM LEAP-1A efficiency and flexible cabin completion options.
+              </p>
+
+              <!-- Key Technical Specs Grid -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 pt-6 border-t border-white/10">
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-muted block">Build Year</span>
+                  <span class="text-sm font-semibold text-alabaster mt-1 block">2025 (New)</span>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-muted block">Max Range</span>
+                  <span class="text-sm font-semibold text-alabaster mt-1 block">3,400 NM</span>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-muted block">Configuration</span>
+                  <span class="text-sm font-semibold text-alabaster mt-1 block">180 PAX / VIP</span>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.18em] text-muted block">Status</span>
+                  <span class="text-sm font-semibold text-champagne mt-1 block">Immediate LOI</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+              <div>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-muted block">Valuation &amp; Technical Logs</span>
+                <span class="text-sm text-alabaster font-medium">Released Upon NDA / Buyer Verification</span>
+              </div>
+              <button type="button" onclick="openSpecModal('AIRBUS A320-251neo | 2025', 'Commercial / VIP Airline Mandate')" class="px-6 py-3.5 rounded-xl bg-champagne hover:bg-champagneLight text-obsidian text-xs uppercase tracking-[0.18em] font-semibold transition-all text-center shadow-lg">
+                Request Dossier / Spec Sheet
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECONDARY EXECUTIVE JET INVENTORY -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+        
+        <!-- Aircraft Card 2: Gulfstream G650ER -->
+        <div class="rounded-3xl bg-midnight gold-border-glow overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-64 bg-surface overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1583416750470-965b2707b355?auto=format&fit=crop&w=1200&q=80" 
+                alt="Gulfstream G650ER" 
+                onerror="this.style.display='none'"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-midnight via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/85 border border-champagne/40 text-champagne text-[10px] uppercase tracking-[0.18em]">
+                Ultra-Long Range
+              </span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <div class="flex items-center justify-between text-xs text-muted uppercase tracking-[0.16em]">
+                <span>Year: 2023 • Low Total Time</span>
+                <span class="text-champagne">Turnkey Delivery</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl text-alabaster mt-2">Gulfstream G650ER</h3>
+              <p class="mt-3 text-sm text-muted leading-relaxed">
+                Non-stop Dubai to New York capability with bespoke 14-passenger executive cabin, aft stateroom, and Ka-Band high-speed global connectivity.
+              </p>
+              <div class="grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10 text-xs">
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Range</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">7,500 NM</span>
+                </div>
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Cabin</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">14 PAX • 4 Zones</span>
+                </div>
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Programs</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">RRCC / PlaneParts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7">
+            <button type="button" onclick="openSpecModal('Gulfstream G650ER (2023)', 'Ultra-Long Range Executive Jet')" class="w-full py-3.5 rounded-xl border border-champagne/50 text-champagne hover:bg-champagne hover:text-obsidian text-xs uppercase tracking-[0.18em] font-medium transition-all">
+              Request Dossier / Spec Sheet
+            </button>
+          </div>
+        </div>
+
+        <!-- Aircraft Card 3: Bombardier Global 7500 -->
+        <div class="rounded-3xl bg-midnight gold-border-glow overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-64 bg-surface overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1200&q=80" 
+                alt="Bombardier Global 7500" 
+                onerror="this.style.display='none'"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-midnight via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/85 border border-champagne/40 text-champagne text-[10px] uppercase tracking-[0.18em]">
+                Flagship Business Jet
+              </span>
+            </div>
+            <div class="p-7 sm:p-8">
+              <div class="flex items-center justify-between text-xs text-muted uppercase tracking-[0.16em]">
+                <span>Year: 2024 • Single Owner</span>
+                <span class="text-champagne">Off-Market</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl text-alabaster mt-2">Bombardier Global 7500</h3>
+              <p class="mt-3 text-sm text-muted leading-relaxed">
+                Industry-leading 7,700 NM range featuring four true living spaces, permanent master suite with stand-up shower, and Smooth Flex Wing technology.
+              </p>
+              <div class="grid grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10 text-xs">
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Range</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">7,700 NM</span>
+                </div>
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Cabin</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">16 PAX • Master Suite</span>
+                </div>
+                <div>
+                  <span class="text-muted block text-[10px] uppercase tracking-wider">Base</span>
+                  <span class="text-alabaster font-medium mt-0.5 block">DXB / GVA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="px-7 sm:px-8 pb-7">
+            <button type="button" onclick="openSpecModal('Bombardier Global 7500 (2024)', 'Off-Market Flagship Business Jet')" class="w-full py-3.5 rounded-xl border border-champagne/50 text-champagne hover:bg-champagne hover:text-obsidian text-xs uppercase tracking-[0.18em] font-medium transition-all">
+              Request Dossier / Spec Sheet
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE PRIVATE JET CHARTER ESTIMATOR -->
+      <div id="charter" class="rounded-3xl bg-gradient-to-br from-midnight via-surface to-midnight border border-champagne/30 p-7 sm:p-10 lg:p-12 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <span class="text-xs uppercase tracking-[0.25em] text-champagne block mb-2">24/7 Flight Concierge</span>
+            <h3 class="font-serif text-3xl sm:text-4xl text-alabaster">Private Jet Charter Desk</h3>
+            <p class="mt-4 text-sm text-muted leading-relaxed">
+              Arrange bespoke point-to-point executive flights between Dubai, Europe, North America, and Asia with VIP FBO terminal clearance and tail-specific aircraft curation.
+            </p>
+            <div class="mt-6 space-y-2.5 text-xs text-alabaster/80">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check text-champagne"></i>
+                <span>Wheels-up readiness within 4 hours globally</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check text-champagne"></i>
+                <span>Direct tarmac transfer &amp; bespoke inflight dining</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-check text-champagne"></i>
+                <span>Empty-leg priority alerts for regular flyers</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="charterForm" onsubmit="calculateCharter(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-obsidian/75 p-6 rounded-2xl border border-white/10">
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Departure Airport (ICAO/IATA)</label>
+                <input type="text" id="depAirport" required placeholder="e.g., DXB (Dubai Intl)" value="DXB (Dubai)" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Arrival Airport (ICAO/IATA)</label>
+                <input type="text" id="arrAirport" required placeholder="e.g., LHR / GVA / TEB" value="GVA (Geneva)" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Aircraft Category</label>
+                <select id="aircraftClass" class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne">
+                  <option value="light">Light Jet (Up to 6 PAX • Citation CJ4)</option>
+                  <option value="midsize">Super-Midsize (Up to 9 PAX • Challenger 350)</option>
+                  <option value="heavy" selected>Heavy Jet (Up to 14 PAX • Falcon 900LX)</option>
+                  <option value="ultralong">Ultra-Long Range (Up to 16 PAX • Global 7500)</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Passengers</label>
+                  <input type="number" id="paxCount" min="1" max="19" value="6" required class="w-full px-4 py-3 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Departure Date</label>
+                  <input type="date" id="flightDate" required class="w-full px-3 py-3 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+              </div>
+              <div class="sm:col-span-2 pt-2">
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-champagne hover:bg-champagneLight text-obsidian text-xs uppercase tracking-[0.2em] font-semibold transition-all">
+                  Generate Instant Flight Brief &amp; Charter Estimate
+                </button>
+              </div>
+            </form>
+
+            <!-- Dynamic Charter Brief Result Box -->
+            <div id="charterResult" class="hidden mt-4 p-5 rounded-2xl bg-midnight border border-champagne/50 animate-fade-up">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-champagne font-semibold">Preliminary Flight Brief</span>
+                  <p id="charterRouteText" class="font-serif text-xl text-alabaster mt-0.5">DXB → GVA • Heavy Jet</p>
+                  <p id="charterEstimateText" class="text-xs text-muted mt-1">Estimated Charter Range: $58,000 – $66,500 • Non-Stop VIP FBO</p>
+                </div>
+                <button type="button" onclick="transferCharterToDesk()" class="shrink-0 px-5 py-2.5 rounded-xl bg-champagne text-obsidian text-xs uppercase tracking-[0.16em] font-semibold hover:bg-champagneLight transition-all">
+                  Confirm Tail Availability →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. DUBAI LUXURY REAL ESTATE PORTFOLIO                                 -->
+  <!-- ===================================================================== -->
+  <section id="real-estate" class="py-24 sm:py-32 bg-midnight relative border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Header & Currency Note -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.28em] text-champagne block mb-3">02 / Dubai Prime &amp; Off-Market Properties</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-alabaster font-normal">
+            Dubai Luxury Real Estate Portfolio
+          </h2>
+        </div>
+        <div class="text-xs text-muted flex items-center gap-2">
+          <i class="fa-solid fa-coins text-champagne"></i>
+          <span>Displaying live valuations in <strong id="activeCurrencyLabel" class="text-alabaster">USD ($)</strong> — switch currency in top bar.</span>
+        </div>
+      </div>
+
+      <!-- Interactive Category & District Filters -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-10 border-b border-white/10">
+        <!-- Category Pills -->
+        <div class="flex flex-wrap gap-2" id="propertyCategoryFilters">
+          <button type="button" onclick="filterProperties('all')" data-filter="all" class="prop-filter-btn px-5 py-2.5 rounded-full bg-champagne text-obsidian text-xs uppercase tracking-[0.16em] font-semibold transition-all">
+            All Properties
+          </button>
+          <button type="button" onclick="filterProperties('villa')" data-filter="villa" class="prop-filter-btn px-5 py-2.5 rounded-full bg-obsidian/70 border border-white/15 text-alabaster/80 hover:border-champagne text-xs uppercase tracking-[0.16em] transition-all">
+            Waterfront Villas
+          </button>
+          <button type="button" onclick="filterProperties('penthouse')" data-filter="penthouse" class="prop-filter-btn px-5 py-2.5 rounded-full bg-obsidian/70 border border-white/15 text-alabaster/80 hover:border-champagne text-xs uppercase tracking-[0.16em] transition-all">
+            Sky Penthouses
+          </button>
+          <button type="button" onclick="filterProperties('offmarket')" data-filter="offmarket" class="prop-filter-btn px-5 py-2.5 rounded-full bg-obsidian/70 border border-white/15 text-alabaster/80 hover:border-champagne text-xs uppercase tracking-[0.16em] transition-all">
+            Off-Market Vault
+          </button>
+        </div>
+
+        <!-- District Dropdown -->
+        <div class="flex items-center gap-2.5">
+          <label for="districtSelect" class="text-[11px] uppercase tracking-[0.18em] text-muted">District:</label>
+          <select id="districtSelect" onchange="applyPropertyFilters()" class="px-4 py-2.5 rounded-full bg-obsidian border border-white/15 text-xs text-alabaster focus:outline-none focus:border-champagne">
+            <option value="all">All Prime Districts</option>
+            <option value="Palm Jumeirah">Palm Jumeirah</option>
+            <option value="Downtown Dubai">Downtown Dubai</option>
+            <option value="Emirates Hills">Emirates Hills</option>
+            <option value="Dubai Harbour">Dubai Harbour</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Property Cards Grid (Rendered Dynamically for Seamless Currency & Filter Updates) -->
+      <div id="propertyGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Populated via JavaScript -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. CROSS-SECTOR CONCIERGE & ABOUT SHARON LAFONT                       -->
+  <!-- ===================================================================== -->
+  <section id="advisory" class="py-24 sm:py-32 bg-obsidian relative border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center mb-24">
+        <!-- Editorial Portrait / Aesthetic Frame -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden gold-border-glow bg-midnight p-3">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/5] bg-surface">
+              <img 
+                src="https://images.unsplash.com/photo-1582653291997-079a1c04e5a1?auto=format&fit=crop&w=1000&q=80" 
+                alt="Dubai Private Aviation & Luxury Architecture" 
+                onerror="this.style.display='none'"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6">
+                <span class="text-[10px] uppercase tracking-[0.25em] text-champagne block">Principal Advisor</span>
+                <p class="font-serif text-2xl text-alabaster mt-1">Sharon Lafont</p>
+                <p class="text-xs text-alabaster/75 mt-1">Private Aviation &amp; Dubai Luxury Real Estate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Narrative -->
+        <div class="lg:col-span-7">
+          <span class="text-xs uppercase tracking-[0.28em] text-champagne block mb-3">03 / The Cross-Sector Advantage</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-alabaster font-normal leading-tight">
+            One Discreet Advisor Bridging Global Airspace &amp; Dubai Trophy Assets
+          </h2>
+          <p class="mt-6 text-base text-alabaster/80 leading-relaxed font-light">
+            Ultra-high-net-worth principals rarely operate in silos. Whether acquiring a commercial or corporate aircraft, arranging immediate executive charter into Al Maktoum (DWC), or securing a waterfront villa on Palm Jumeirah, Sharon Lafont delivers unified execution under strict confidentiality.
+          </p>
+          <p class="mt-4 text-sm text-muted leading-relaxed">
+            With direct relationships across international aircraft registries, aviation capital desks, and Dubai’s premier developers and private family offices, every mandate is structured for speed, discretion, and long-term asset value.
+          </p>
+
+          <!-- Key Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10 pt-8 border-t border-white/10">
+            <div>
+              <span class="font-serif text-2xl text-champagne block">Direct</span>
+              <span class="text-xs text-alabaster/80 mt-1 block">Principal-to-Principal Mandate Access</span>
+            </div>
+            <div>
+              <span class="font-serif text-2xl text-champagne block">Dual-Hub</span>
+              <span class="text-xs text-alabaster/80 mt-1 block">European Aviation &amp; Dubai Real Estate</span>
+            </div>
+            <div>
+              <span class="font-serif text-2xl text-champagne block">100% NDA</span>
+              <span class="text-xs text-alabaster/80 mt-1 block">Confidential Off-Market Vault</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Transaction Workflow -->
+      <div>
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs uppercase tracking-[0.25em] text-champagne">Bespoke Execution Protocol</span>
+          <h3 class="font-serif text-3xl sm:text-4xl text-alabaster mt-2">From Mandate to Seamless Closing</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-8 rounded-3xl bg-midnight border border-white/10 hover:border-champagne/40 transition-all">
+            <span class="font-serif text-4xl text-champagne/80 italic">01.</span>
+            <h4 class="font-serif text-2xl text-alabaster mt-4">Mandate &amp; Consultation</h4>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              Private briefing to define mission profile, aircraft technical requirements, or Dubai capital allocation and lifestyle criteria.
+            </p>
+          </div>
+          <div class="p-8 rounded-3xl bg-midnight border border-white/10 hover:border-champagne/40 transition-all">
+            <span class="font-serif text-4xl text-champagne/80 italic">02.</span>
+            <h4 class="font-serif text-2xl text-alabaster mt-4">Curated Sourcing &amp; Due Diligence</h4>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              Off-market inventory identification, pre-buy technical log audits, valuation benchmarking, and private physical or virtual inspections.
+            </p>
+          </div>
+          <div class="p-8 rounded-3xl bg-midnight border border-white/10 hover:border-champagne/40 transition-all">
+            <span class="font-serif text-4xl text-champagne/80 italic">03.</span>
+            <h4 class="font-serif text-2xl text-alabaster mt-4">Discreet Closing &amp; Delivery</h4>
+            <p class="mt-3 text-sm text-muted leading-relaxed">
+              End-to-end coordination with aviation counsel, escrow agents, and Dubai Land Department (DLD) transfer desks for effortless handover.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. PRIVATE DESK (SEGMENTED LEAD CAPTURE & EXECUTIVE FOOTER)           -->
+  <!-- ===================================================================== -->
+  <section id="private-desk" class="py-24 sm:py-32 bg-midnight relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left Column: Direct Executive Channels -->
+        <div class="lg:col-span-5">
+          <span class="text-xs uppercase tracking-[0.28em] text-champagne block mb-3">04 / Private Desk</span>
+          <h2 class="font-serif text-3xl sm:text-5xl text-alabaster font-normal">
+            Initiate a Confidential Inquiry
+          </h2>
+          <p class="mt-4 text-sm text-muted leading-relaxed">
+            Select your mandate category to route your inquiry directly to Sharon Lafont’s executive desk. Responses are prioritized within 2 business hours across GST and CET time zones.
+          </p>
+
+          <!-- Direct Contact Cards -->
+          <div class="mt-8 space-y-4">
+            <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-obsidian border border-white/10 hover:border-champagne transition-all group">
+              <div class="flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-champagne/15 text-champagne flex items-center justify-center text-lg">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-muted block">Direct Executive Line</span>
+                  <span class="text-sm font-medium text-alabaster group-hover:text-champagne transition-colors">WhatsApp Private Concierge</span>
+                </div>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs text-muted group-hover:text-champagne"></i>
+            </a>
+
+            <div class="flex items-center justify-between p-4 rounded-2xl bg-obsidian border border-white/10">
+              <div class="flex items-center gap-4">
+                <div class="w-11 h-11 rounded-full bg-champagne/15 text-champagne flex items-center justify-center text-base">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-muted block">Mandates &amp; LOIs</span>
+                  <span class="text-sm font-medium text-alabaster" id="deskEmailText">desk@sharonlafont.com</span>
+                </div>
+              </div>
+              <button type="button" onclick="copyDeskEmail()" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-champagne hover:text-obsidian text-[11px] uppercase tracking-wider text-champagne transition-all">
+                Copy
+              </button>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-obsidian/60 border border-white/5 flex items-center justify-between text-xs text-muted">
+              <span class="flex items-center gap-2"><i class="fa-regular fa-clock text-champagne"></i> Dubai Desk (GST / UTC+4)</span>
+              <span id="dubaiLiveClock" class="text-alabaster font-mono">Active Desk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Segmented Interactive Lead Capture Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-obsidian border border-champagne/30 p-6 sm:p-10 shadow-2xl">
+            
+            <!-- Segmented Tabs -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 p-1.5 rounded-2xl bg-midnight border border-white/10 mb-8">
+              <button type="button" onclick="switchDeskTab('aviation')" data-desktab="aviation" class="desk-tab-btn py-3 px-4 rounded-xl bg-champagne text-obsidian text-[11px] uppercase tracking-[0.15em] font-semibold transition-all">
+                Aircraft Acquisition / Sale
+              </button>
+              <button type="button" onclick="switchDeskTab('charter')" data-desktab="charter" class="desk-tab-btn py-3 px-4 rounded-xl text-alabaster/75 hover:text-alabaster text-[11px] uppercase tracking-[0.15em] font-medium transition-all">
+                Private Charter
+              </button>
+              <button type="button" onclick="switchDeskTab('realestate')" data-desktab="realestate" class="desk-tab-btn py-3 px-4 rounded-xl text-alabaster/75 hover:text-alabaster text-[11px] uppercase tracking-[0.15em] font-medium transition-all">
+                Dubai Property Inquiry
+              </button>
+            </div>
+
+            <form id="privateDeskForm" onsubmit="submitDeskForm(event)" class="space-y-5">
+              <input type="hidden" id="deskCategoryInput" value="Aircraft Acquisition / Sale" />
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Full Name / Principal Title *</label>
+                  <input type="text" id="deskName" required placeholder="e.g., Alexander Vance" class="w-full px-4 py-3.5 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Company / Family Office</label>
+                  <input type="text" id="deskOrg" placeholder="e.g., Apex Aviation Holdings" class="w-full px-4 py-3.5 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Corporate Email *</label>
+                  <input type="email" id="deskEmail" required placeholder="principal@domain.com" class="w-full px-4 py-3.5 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+                <div>
+                  <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-2">Direct Phone / WhatsApp *</label>
+                  <input type="tel" id="deskPhone" required placeholder="+971 50 000 0000" class="w-full px-4 py-3.5 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+                </div>
+              </div>
+
+              <div>
+                <label id="deskDynamicLabel" class="block text-[10px] uppercase tracking-[0.18em] text-champagne mb-2">
+                  Target Aircraft / Mandate Scope (e.g., 2025 Airbus A320-251neo, Fleet Acquisition) *
+                </label>
+                <textarea id="deskNotes" rows="4" required placeholder="Provide mission profile, timeline, or preferred contact protocol..." class="w-full px-4 py-3.5 rounded-xl bg-midnight border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne"></textarea>
+              </div>
+
+              <div class="flex items-center justify-between gap-4 pt-2">
+                <span class="text-[11px] text-muted flex items-center gap-2">
+                  <i class="fa-solid fa-lock text-champagne"></i> Protected under strict client confidentiality.
+                </span>
+                <button type="submit" class="px-8 py-4 rounded-xl bg-champagne hover:bg-champagneLight text-obsidian text-xs uppercase tracking-[0.2em] font-semibold transition-all shadow-lg">
+                  Transmit to Private Desk
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation State -->
+            <div id="deskConfirmation" class="hidden py-10 text-center space-y-4 animate-fade-up">
+              <div class="w-14 h-14 rounded-full bg-champagne/20 border border-champagne text-champagne flex items-center justify-center mx-auto text-xl">
+                <i class="fa-solid fa-check"></i>
+              </div>
+              <h3 class="font-serif text-3xl text-alabaster">Mandate Inquiry Logged</h3>
+              <p id="deskConfirmMsg" class="text-sm text-muted max-w-md mx-auto leading-relaxed">
+                Thank you. Your confidential dossier request has been routed directly to Sharon Lafont’s Private Desk.
+              </p>
+              <button type="button" onclick="resetDeskForm()" class="mt-4 px-6 py-2.5 rounded-full border border-white/20 text-xs uppercase tracking-[0.18em] text-alabaster hover:border-champagne hover:text-champagne transition-all">
+                Submit Another Inquiry
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Executive Footer -->
+      <footer class="mt-24 pt-10 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+        <div class="flex items-center gap-3">
+          <span class="font-serif text-base tracking-[0.2em] text-alabaster">SHARON LAFONT</span>
+          <span>•</span>
+          <span>Private Aviation &amp; Luxury Real Estate</span>
+        </div>
+        <div>
+          <span>Dubai, UAE • Geneva, Switzerland • All Mandates Subject to Verification</span>
+        </div>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- GATED NDA / SPEC SHEET & PRIVATE VIEWING MODAL                        -->
+  <!-- ===================================================================== -->
+  <div id="dossierModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/85 backdrop-blur-md">
+    <div class="relative w-full max-w-lg rounded-3xl bg-midnight border border-champagne/40 p-7 sm:p-9 shadow-2xl animate-fade-up">
+      <button type="button" onclick="closeSpecModal()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 text-alabaster flex items-center justify-center transition-colors">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="modalFormContainer">
+        <span id="modalBadge" class="text-[10px] uppercase tracking-[0.25em] text-champagne font-semibold block">
+          Gated Technical Dossier &amp; NDA Access
+        </span>
+        <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl text-alabaster mt-1.5">
+          AIRBUS A320-251neo | 2025
+        </h3>
+        <p id="modalSubtitle" class="text-xs text-muted mt-1">
+          Complete verification below to receive full specification logs, pricing guidance, and LOI instructions.
+        </p>
+
+        <form onsubmit="submitModalRequest(event)" class="mt-6 space-y-4">
+          <div>
+            <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Principal / Broker Name *</label>
+            <input type="text" id="modalName" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Email Address *</label>
+              <input type="email" id="modalEmail" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-[0.18em] text-muted mb-1.5">Role *</label>
+              <select id="modalRole" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/15 text-sm text-alabaster focus:outline-none focus:border-champagne">
+                <option value="Direct Principal / Buyer">Direct Principal / Buyer</option>
+                <option value="Airline / Fleet Operator">Airline / Fleet Operator</option>
+                <option value="Family Office / Fund">Family Office / Fund</option>
+                <option value="Mandated Representative">Mandated Representative</option>
+              </select>
+            </div>
+          </div>
+          <label class="flex items-start gap-2.5 text-xs text-muted pt-1 cursor-pointer">
+            <input type="checkbox" required checked class="mt-0.5 accent-[#D4AF37]" />
+            <span>I acknowledge non-circumvention and confidentiality terms regarding off-market inventory details.</span>
+          </label>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-champagne hover:bg-champagneLight text-obsidian text-xs uppercase tracking-[0.18em] font-semibold transition-all mt-2">
+            Unlock &amp; Request Dossier
+          </button>
+        </form>
+      </div>
+
+      <div id="modalSuccessContainer" class="hidden py-6 text-center space-y-4">
+        <div class="w-12 h-12 rounded-full bg-champagne/20 border border-champagne text-champagne flex items-center justify-center mx-auto">
+          <i class="fa-solid fa-file-shield"></i>
+        </div>
+        <h4 class="font-serif text-2xl text-alabaster">Dossier Dispatched</h4>
+        <p id="modalSuccessText" class="text-xs text-muted leading-relaxed">
+          Verification logged. Full technical spec sheet and direct desk contact details have been queued for your email.
+        </p>
+        <button type="button" onclick="closeSpecModal()" class="px-6 py-2.5 rounded-full bg-champagne text-obsidian text-xs uppercase tracking-[0.18em] font-semibold">
+          Return to Portfolio
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3.5 rounded-2xl bg-midnight border border-champagne text-alabaster text-xs shadow-2xl items-center gap-3">
+    <i class="fa-solid fa-circle-check text-champagne"></i>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTERACTIVITY & STATE MANAGEMENT                           -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. STATE & DATA
+    let currentCurrency = 'USD';
+    let currentCategoryFilter = 'all';
+
+    const currencyRates = {
+      USD: { symbol: '$', rate: 1, label: 'USD ($)' },
+      AED: { symbol: 'AED ', rate: 3.6725, label: 'AED (د.إ)' },
+      EUR: { symbol: '€', rate: 0.92, label: 'EUR (€)' }
+    };
+
+    const properties = [
+      {
+        id: 'palm-villa',
+        title: 'Signature Frond Villa',
+        district: 'Palm Jumeirah',
+        category: 'villa',
+        categoryLabel: 'Waterfront Villa',
+        priceUSD: 24500000,
+        beds: 6,
+        area: '13,800 sq.ft',
+        yieldBadge: '7.4% Est. Yield',
+        image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Private beachfront sanctuary with 45m private shoreline, infinity lap pool, basement 6-car gallery, and Atlantis views.'
+      },
+      {
+        id: 'downtown-penthouse',
+        title: 'Burj Vista Sky Penthouse',
+        district: 'Downtown Dubai',
+        category: 'penthouse',
+        categoryLabel: 'Sky Penthouse',
+        priceUSD: 18900000,
+        beds: 5,
+        area: '11,200 sq.ft',
+        yieldBadge: '8.1% Est. Yield',
+        image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Full-floor duplex residence with private elevator foyer, 360-degree Burj Khalifa panorama, and dedicated wellness spa.'
+      },
+      {
+        id: 'emirates-hills-mansion',
+        title: 'Sector E Golf Estate',
+        district: 'Emirates Hills',
+        category: 'offmarket',
+        categoryLabel: 'Off-Market Vault',
+        priceUSD: 36000000,
+        beds: 7,
+        area: '21,500 sq.ft',
+        yieldBadge: 'Trophy Asset',
+        image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Architectural neo-modern mansion overlooking Montgomerie fairways. Offered strictly off-market to verified principals.'
+      },
+      {
+        id: 'harbour-triplex',
+        title: 'Marina Crown Triplex',
+        district: 'Dubai Harbour',
+        category: 'penthouse',
+        categoryLabel: 'Sky Penthouse',
+        priceUSD: 14200000,
+        beds: 4,
+        area: '8,950 sq.ft',
+        yieldBadge: '8.6% Est. Yield',
+        image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Superyacht-berth adjacent sky residence with cantilevered terrace pool and private concierge access.'
+      },
+      {
+        id: 'palm-crown-estate',
+        title: 'Jumeirah Bay Island Plot & Villa',
+        district: 'Palm Jumeirah',
+        category: 'offmarket',
+        categoryLabel: 'Off-Market Vault',
+        priceUSD: 42000000,
+        beds: 6,
+        area: '18,400 sq.ft',
+        yieldBadge: 'Ultra-Rare',
+        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Custom European-finished coastal estate featuring private yacht mooring and uninterrupted Arabian Gulf horizon.'
+      },
+      {
+        id: 'harbour-waterfront',
+        title: 'The Cove Waterfront Residence',
+        district: 'Dubai Harbour',
+        category: 'villa',
+        categoryLabel: 'Waterfront Villa',
+        priceUSD: 11800000,
+        beds: 5,
+        area: '7,600 sq.ft',
+        yieldBadge: '7.9% Est. Yield',
+        image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Turnkey contemporary waterfront townhouse villa with private elevator, double-height salon, and beach club membership.'
+      }
+    ];
+
+    // 2. CURRENCY CONVERSION & RENDERING
+    function formatPrice(usdAmount) {
+      const cfg = currencyRates[currentCurrency];
+      const converted = usdAmount * cfg.rate;
+      if (converted >= 1000000) {
+        return `${cfg.symbol}${(converted / 1000000).toFixed(2)}M`;
+      }
+      return `${cfg.symbol}${Math.round(converted).toLocaleString()}`;
+    }
+
+    function setCurrency(curr) {
+      currentCurrency = curr;
+      document.querySelectorAll('.curr-btn').forEach(btn => {
+        if (btn.dataset.curr === curr) {
+          btn.classList.add('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.remove('text-alabaster/70');
+        } else {
+          btn.classList.remove('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.add('text-alabaster/70');
+        }
+      });
+      document.getElementById('activeCurrencyLabel').textContent = currencyRates[curr].label;
+      renderProperties();
+    }
+
+    // 3. PROPERTY FILTERING & GRID RENDER
+    function filterProperties(category) {
+      currentCategoryFilter = category;
+      document.querySelectorAll('.prop-filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.add('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.remove('bg-obsidian/70', 'text-alabaster/80', 'border', 'border-white/15');
+        } else {
+          btn.classList.remove('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.add('bg-obsidian/70', 'text-alabaster/80', 'border', 'border-white/15');
+        }
+      });
+      applyPropertyFilters();
+    }
+
+    function applyPropertyFilters() {
+      renderProperties();
+    }
+
+    function renderProperties() {
+      const grid = document.getElementById('propertyGrid');
+      const selectedDistrict = document.getElementById('districtSelect').value;
+
+      const filtered = properties.filter(p => {
+        const matchCat = currentCategoryFilter === 'all' || p.category === currentCategoryFilter;
+        const matchDist = selectedDistrict === 'all' || p.district === selectedDistrict;
+        return matchCat && matchDist;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-16 rounded-3xl bg-obsidian border border-white/10">
+            <p class="font-serif text-2xl text-alabaster">No public listings match this exact filter.</p>
+            <p class="text-xs text-muted mt-2">Additional off-market residences are available via our Private Desk.</p>
+            <button type="button" onclick="filterProperties('all'); document.getElementById('districtSelect').value='all'; renderProperties();" class="mt-5 px-5 py-2.5 rounded-full border border-champagne text-champagne text-xs uppercase tracking-widest">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(prop => `
+        <article class="rounded-3xl bg-obsidian gold-border-glow overflow-hidden flex flex-col justify-between group animate-fade-up">
+          <div>
+            <div class="relative h-60 bg-surface overflow-hidden">
+              <img 
+                src="${prop.image}" 
+                alt="${prop.title}" 
+                onerror="this.style.display='none'"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/30"></div>
+              <div class="absolute top-4 left-4 flex items-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-obsidian/85 backdrop-blur-md border border-white/15 text-alabaster text-[10px] uppercase tracking-[0.16em]">
+                  ${prop.categoryLabel}
+                </span>
+              </div>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-champagne/90 text-obsidian text-[10px] uppercase tracking-[0.14em] font-bold">
+                ${prop.yieldBadge}
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-7">
+              <div class="flex items-center justify-between text-xs text-champagne uppercase tracking-[0.18em]">
+                <span><i class="fa-solid fa-location-dot mr-1.5"></i>${prop.district}</span>
+              </div>
+              <h3 class="font-serif text-2xl text-alabaster mt-1.5">${prop.title}</h3>
+              <p class="font-serif text-2xl sm:text-3xl text-champagne mt-2 font-medium">
+                ${formatPrice(prop.priceUSD)}
+              </p>
+              <p class="mt-3 text-xs text-muted leading-relaxed">
+                ${prop.desc}
+              </p>
+
+              <div class="grid grid-cols-2 gap-3 mt-5 pt-4 border-t border-white/10 text-xs">
+                <div>
+                  <span class="text-muted text-[10px] uppercase tracking-wider block">Configuration</span>
+                  <span class="text-alabaster font-medium">${prop.beds} Bedrooms + Staff</span>
+                </div>
+                <div>
+                  <span class="text-muted text-[10px] uppercase tracking-wider block">Built-Up Area</span>
+                  <span class="text-alabaster font-medium">${prop.area}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 sm:px-7 pb-6">
+            <button type="button" onclick="openSpecModal('${prop.title} — ${prop.district}', 'Private Viewing & Floorplan Dossier (${formatPrice(prop.priceUSD)})', 'Private Viewing & Brochure Request')" class="w-full py-3.5 rounded-xl border border-champagne/50 text-champagne hover:bg-champagne hover:text-obsidian text-xs uppercase tracking-[0.18em] font-medium transition-all">
+              Schedule Private Viewing
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 4. CHARTER ESTIMATOR LOGIC
+    let lastCharterSummary = '';
+    function calculateCharter(e) {
+      e.preventDefault();
+      const dep = document.getElementById('depAirport').value.trim();
+      const arr = document.getElementById('arrAirport').value.trim();
+      const cls = document.getElementById('aircraftClass').value;
+      const pax = document.getElementById('paxCount').value;
+      const date = document.getElementById('flightDate').value;
+
+      const classData = {
+        light: { name: 'Light Jet', range: '$18,500 – $24,000' },
+        midsize: { name: 'Super-Midsize Jet', range: '$34,000 – $42,500' },
+        heavy: { name: 'Heavy Executive Jet', range: '$56,000 – $68,000' },
+        ultralong: { name: 'Ultra-Long Range Flagship', range: '$82,000 – $98,000' }
+      };
+
+      const info = classData[cls];
+      lastCharterSummary = `Charter Request: ${dep} to ${arr} | ${info.name} | ${pax} PAX | Date: ${date} (Est. ${info.range})`;
+
+      document.getElementById('charterRouteText').textContent = `${dep} → ${arr} • ${info.name} (${pax} PAX)`;
+      document.getElementById('charterEstimateText').textContent = `Indicative Charter Range: ${info.range} • Date: ${date} • VIP FBO Handling Included`;
+      document.getElementById('charterResult').classList.remove('hidden');
+    }
+
+    function transferCharterToDesk() {
+      switchDeskTab('charter');
+      document.getElementById('deskNotes').value = lastCharterSummary;
+      document.getElementById('private-desk').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // 5. NAVIGATION & MOBILE MENU
+    function navigateVertical(sectionId) {
+      const target = document.getElementById(sectionId);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // 6. GATED MODAL INTERACTIONS
+    function openSpecModal(title, subtitle, badge = 'Gated Technical Dossier & NDA Access') {
+      document.getElementById('modalBadge').textContent = badge;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalSubtitle').textContent = subtitle;
+      document.getElementById('modalFormContainer').classList.remove('hidden');
+      document.getElementById('modalSuccessContainer').classList.add('hidden');
+      const modal = document.getElementById('dossierModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSpecModal() {
+      const modal = document.getElementById('dossierModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitModalRequest(e) {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value;
+      const email = document.getElementById('modalEmail').value;
+      const title = document.getElementById('modalTitle').textContent;
+
+      document.getElementById('modalSuccessText').textContent =
+        `Thank you, ${name}. The confidential dossier for "${title}" has been dispatched to ${email}. Sharon Lafont’s Private Desk will follow up shortly.`;
+      document.getElementById('modalFormContainer').classList.add('hidden');
+      document.getElementById('modalSuccessContainer').classList.remove('hidden');
+    }
+
+    // 7. PRIVATE DESK SEGMENTED TABS & FORM
+    function switchDeskTab(tabKey) {
+      const labels = {
+        aviation: {
+          cat: 'Aircraft Acquisition / Sale',
+          prompt: 'Target Aircraft / Mandate Scope (e.g., 2025 Airbus A320-251neo, Fleet Acquisition) *'
+        },
+        charter: {
+          cat: 'Private Charter',
+          prompt: 'Flight Itinerary (Departure, Destination, Date, Passenger Count) *'
+        },
+        realestate: {
+          cat: 'Dubai Property Inquiry',
+          prompt: 'Target Dubai District, Property Type & Budget Range *'
+        }
+      };
+
+      document.querySelectorAll('.desk-tab-btn').forEach(btn => {
+        if (btn.dataset.desktab === tabKey) {
+          btn.classList.add('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.remove('text-alabaster/75');
+        } else {
+          btn.classList.remove('bg-champagne', 'text-obsidian', 'font-semibold');
+          btn.classList.add('text-alabaster/75');
+        }
+      });
+
+      document.getElementById('deskCategoryInput').value = labels[tabKey].cat;
+      document.getElementById('deskDynamicLabel').textContent = labels[tabKey].prompt;
+    }
+
+    function submitDeskForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('deskName').value;
+      const cat = document.getElementById('deskCategoryInput').value;
+
+      document.getElementById('deskConfirmMsg').textContent =
+        `Thank you, ${name}. Your confidential ${cat} brief has been logged with Sharon Lafont’s executive desk.`;
+      document.getElementById('privateDeskForm').classList.add('hidden');
+      document.getElementById('deskConfirmation').classList.remove('hidden');
+    }
+
+    function resetDeskForm() {
+      document.getElementById('privateDeskForm').reset();
+      document.getElementById('deskConfirmation').classList.add('hidden');
+      document.getElementById('privateDeskForm').classList.remove('hidden');
+    }
+
+    // 8. CLIPBOARD COPY & LIVE DUBAI CLOCK
+    function copyDeskEmail() {
+      const email = document.getElementById('deskEmailText').textContent;
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = `Copied ${email} to clipboard`;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    function updateDubaiClock() {
+      try {
+        const now = new Date();
+        const dubaiTime = now.toLocaleTimeString('en-GB', {
+          timeZone: 'Asia/Dubai',
+          hour: '2-digit',
+          minute: '2-digit'
+        });
+        document.getElementById('dubaiLiveClock').textContent = `${dubaiTime} GST • Active`;
+      } catch (err) {
+        document.getElementById('dubaiLiveClock').textContent = 'GST (UTC+4) • Active';
+      }
+    }
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      // Set default tomorrow date on charter date picker
+      const tomorrow = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+      const dateInput = document.getElementById('flightDate');
+      if (dateInput) dateInput.value = tomorrow;
+
+      renderProperties();
+      updateDubaiClock();
+      setInterval(updateDubaiClock, 30000);
+    });
+  </script>
+</body>
+</html>
+```
